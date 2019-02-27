@@ -1,1 +1,1 @@
-![Interface](forWiki/interface.png)
+![Interface](https://github.com/moevm/adfmp19-weather-advisor/blob/master/forWiki/interface.png)
